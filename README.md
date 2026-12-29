@@ -216,14 +216,14 @@ This contains the main changes in the tool. This replaces the versioning system 
     * Made the code independent on the input format data. When it is of different format than expected it automatically converts it.
     * All temporal wavefiles are format WAV in floating point, little endianness.
     * Internal rework of all variables to handle acoustic data in floating point precision, therefore accepting a broader range of input data.
-    * Output signal weighting_factor and output normalization changed to accomodate the floating point data.
+    * Output signal weighting_factor and output normalization changed to accommodate the floating point data.
     * Changed several libraries to link dynamically when possible.
     * Input parameters functions made robust to errors in the parameters passed in. In the previous version the system crashed without an error message if a parrameter was misspelled.
-    * Added running and configuration scripts for RT06s lecture room data, changed the names of the conf. room data to accomodate.
+    * Added running and configuration scripts for RT06s lecture room data, changed the names of the conf. room data to accommodate.
     * Variable min_xcorr used some hard-coded values according to each meeting. These have been eliminated.
     * Solved a bug when exctracting multiple channels into independent files. This function has been sped-up by using buffers.
     * Solved a bug that caused the signal to groud forever when the input signal was 0 for one analysis window.
-    * Implemented different levels of printout information to accomodate different uses.
+    * Implemented different levels of printout information to accommodate different uses.
 
 - Version 2.1: Some bugfixes solved from 2.0
 	* When  outputing the weights into the .weat files it was sometimes outputing 0's when it meant equal weight
